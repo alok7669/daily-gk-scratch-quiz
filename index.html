@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#071a38">
+  <meta name="description" content="IAS PCS Daily Current Affairs का इंटरैक्टिव स्क्रैच क्विज़">
+  <title>Daily GK & Current Affairs Scratch Quiz</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071a38'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23e31b23' stroke='%23f6c515' stroke-width='4'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-size='28' font-family='Arial' font-weight='700' fill='white'%3EQ%3C/text%3E%3C/svg%3E">
+  <style>
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at top,#183b6c 0,#071a38 48%,#020a16 100%);font-family:"Noto Sans Devanagari","Mangal",system-ui,sans-serif;color:#071a38;padding:18px}
+    .card{width:min(100%,620px);background:#fffdf3;border:7px solid #f6c515;border-radius:30px;box-shadow:0 24px 70px #0009;overflow:hidden;position:relative}
+    header{background:#df1720;color:white;text-align:center;padding:20px 15px 17px;border-bottom:5px solid #f6c515}
+    h1{font-size:clamp(1.3rem,5vw,2rem);line-height:1.15;margin:0;font-weight:900;letter-spacing:.02em}
+    .exams{padding:12px 12px 10px;text-align:center;font-size:.78rem;font-weight:800;border-bottom:2px solid #f6c515}
+    main{padding:18px}
+    .quizline{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.badge{background:#071a38;color:white;border-radius:12px;padding:9px 15px;font-weight:800}.num{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#df1720;color:#fff;border:3px solid #f6c515;font-size:1.3rem;font-weight:900}
+    .question{background:#fff;border:3px solid #f6c515;border-radius:20px;padding:22px 18px;text-align:center;font-size:clamp(1.18rem,4.5vw,1.55rem);line-height:1.45;font-weight:850}
+    .options{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.option{min-height:66px;border:3px solid #123968;background:#f1f5fb;border-radius:16px;display:flex;align-items:center;padding:9px;font-size:.92rem;font-weight:750;line-height:1.25}.letter{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#df1720;color:white;font-weight:900;margin-right:9px}
+    .scratch-title{text-align:center;font-size:.92rem;font-weight:800;margin:4px 0 9px;color:#334155}.scratch-wrap{position:relative;height:126px;border-radius:18px;overflow:hidden;border:3px solid #df1720;background:linear-gradient(135deg,#fff2ad,#f6c515);box-shadow:inset 0 0 20px #a46c0033}.answer{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:14px;font-size:clamp(1.2rem,4.8vw,1.6rem);font-weight:950;color:#b80f18}.answer small{display:block;color:#071a38;font-size:.72em;margin-bottom:4px}canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}.done canvas{opacity:0;pointer-events:none;transition:opacity .45s}.spark{position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle,#fff 0 2px,transparent 3px) 0 0/24px 24px}.done .spark{animation:flash .7s ease}@keyframes flash{50%{opacity:.8}100%{opacity:0}}
+    .actions{display:flex;justify-content:center;margin-top:13px}.reset{border:0;border-radius:999px;background:#071a38;color:#fff;padding:10px 18px;font:inherit;font-weight:800;cursor:pointer}.reset:active{transform:scale(.97)}
+    footer{background:#071a38;color:white;padding:14px 10px;text-align:center;font-size:.86rem;font-weight:800;border-top:4px solid #f6c515}
+    @media(max-width:430px){body{padding:8px}.card{border-width:5px;border-radius:22px}main{padding:13px}.options{gap:8px}.option{font-size:.8rem;padding:7px}.letter{flex-basis:32px;height:32px;margin-right:6px}.scratch-wrap{height:115px}}
+  </style>
+</head>
+<body>
+  <article class="card">
+    <header><h1>DAILY GK &amp; CURRENT AFFAIRS QUIZ</h1></header>
+    <div class="exams">IAS • PCS • SSC • रेलवे • बैंकिंग • SUPER TET • UP TGT–PGT</div>
+    <main>
+      <div class="quizline"><div class="badge">QUIZ 51</div><div class="num">51</div></div>
+      <div class="question">सितंबर 2026 में पुनर्गठित केंद्रीय फिल्म प्रमाणन बोर्ड (CBFC) के अध्यक्ष कौन हैं?</div>
+      <div class="options">
+        <div class="option"><span class="letter">A</span>शशि शेखर वेम्पति</div>
+        <div class="option"><span class="letter">B</span>प्रसून जोशी</div>
+        <div class="option"><span class="letter">C</span>पंकज त्रिपाठी</div>
+        <div class="option"><span class="letter">D</span>रिंकी खन्ना</div>
+      </div>
+      <div class="scratch-title">उत्तर देखने के लिए नीचे दिए गए सिल्वर बॉक्स को स्क्रैच करें</div>
+      <div class="scratch-wrap" id="scratchBox">
+        <div class="answer"><div><small>सही उत्तर</small>A — शशि शेखर वेम्पति</div></div>
+        <div class="spark"></div><canvas id="scratch" aria-label="उत्तर देखने के लिए इस क्षेत्र को स्क्रैच करें"></canvas>
+      </div>
+      <div class="actions"><button class="reset" id="reset">फिर से छुपाएँ</button></div>
+    </main>
+    <footer>IAS PCS Daily Current Affairs &nbsp; | &nbsp; Failure Munch</footer>
+  </article>
+  <script>
+    const canvas=document.getElementById('scratch'), box=document.getElementById('scratchBox'), reset=document.getElementById('reset');
+    const ctx=canvas.getContext('2d',{willReadFrequently:true}); let drawing=false, moves=0;
+    function paint(){const r=box.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);canvas.width=r.width*dpr;canvas.height=r.height*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);const g=ctx.createLinearGradient(0,0,r.width,r.height);g.addColorStop(0,'#8e98a6');g.addColorStop(.45,'#e5e7eb');g.addColorStop(.7,'#a8b0bb');g.addColorStop(1,'#737d89');ctx.globalCompositeOperation='source-over';ctx.fillStyle=g;ctx.fillRect(0,0,r.width,r.height);ctx.fillStyle='#334155';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='800 17px system-ui';ctx.fillText('यहाँ स्क्रैच करें',r.width/2,r.height/2);box.classList.remove('done');moves=0}
+    function point(e){const r=canvas.getBoundingClientRect(),p=e.touches?e.touches[0]:e;return{x:p.clientX-r.left,y:p.clientY-r.top}}
+    function scratch(e){if(!drawing)return;e.preventDefault();const p=point(e);ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.arc(p.x,p.y,24,0,Math.PI*2);ctx.fill();if(++moves%8===0)check()}
+    function check(){const data=ctx.getImageData(0,0,canvas.width,canvas.height).data;let clear=0;for(let i=3;i<data.length;i+=40)if(data[i]<40)clear++;if(clear/(data.length/40)>.42)box.classList.add('done')}
+    canvas.addEventListener('pointerdown',e=>{drawing=true;canvas.setPointerCapture(e.pointerId);scratch(e)});canvas.addEventListener('pointermove',scratch);canvas.addEventListener('pointerup',()=>{drawing=false;check()});canvas.addEventListener('pointercancel',()=>drawing=false);reset.addEventListener('click',paint);addEventListener('resize',paint);paint();
+  </script>
+</body>
+</html>
